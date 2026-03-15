@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme{
+    --basic-color: #549193;
+}
+@layer base{
+    td {
+        font-weight: 400;
+        @apply px-2;
+    }
+    tr{
+        @apply odd:bg-white even:bg-gray-100
+    }
+    textarea{
+      @apply focus:outline-none focus:ring-2 focus:ring-(--basic-color)
+    }
+}
+
+@layer utilities{
+    .btn-basic{ @apply bg-(--basic-color) text-white py-2 px-4 rounded-md hover:bg-[#4a8385] cursor-pointer transition};
+
+    .gray-box{@apply w-4/5 mx-auto p-6 bg-gray-100 rounded-xl};    
+    .label-basic{@apply block mb-2 text-sm font-medium text-(--basic-color)};
+    .input-basic{@apply w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-(--basic-color) border-(--basic-color) };
+      .btn-success {
+    @apply px-4 py-2 rounded bg-green-600 text-white hover:bg-green-700 transition;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 rounded bg-red-600 text-white hover:bg-red-700 transition;
+  }
+
+}
+/* *{
+    border: 1px solid red;
+} */
+a,button,i{
+    cursor: pointer;
+}
+
+
+.sidebar-scroll::-webkit-scrollbar{
+  width:5px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb{
+  background:#adadad;
+  border-radius:20px;
+  cursor: pointer;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track{
+  background:#C8E2DF;
+}
